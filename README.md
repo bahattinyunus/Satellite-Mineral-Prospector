@@ -177,3 +177,7 @@ Sadece kod yazmayı değil, karmaşık problemleri zarif, ölçeklenebilir ve s�
 
 
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
