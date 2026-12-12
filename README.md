@@ -174,10 +174,12 @@ Sadece kod yazmayı değil, karmaşık problemleri zarif, ölçeklenebilir ve s�
 ---
 *© 2026 Anka Silicon Dynamics. Tüm Hakları Saklıdır. Bu yazılım, insanlığın bilimsel ilerlemesine katkı sağlamak amacıyla açık kaynak olarak sunulmuştur.*
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ROBOTICS%20%26%20AUTONOMOUS-0891B2?style=for-the-badge" alt="Robotics & Autonomous Systems" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
